@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tic-Tac-Toe: play with a friend</title>
+  <meta name="description" content="Tic-Tac-Toe for two players on one device. Made with plain HTML, CSS and JavaScript.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='white'/%3E%3Cpath d='M7 7l18 18M25 7L7 25' stroke='%23d62839' stroke-width='5'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+  <div class="navbar">
+    <button class="btn new" type="button">New game</button>
+    <button class="btn mode" type="button">Switch to dark mode</button>
+  </div>
+  <main>
+    <h1 class="heading">Tic-Tac-Toe</h1>
+    <p class="intro">Two players, one device. Take turns picking a square. Get three in a row to win.</p>
+    <p class="res" role="status"></p>
+    <div class="content" role="group" aria-label="Game board">
+      <button class="box" type="button" id="box1"></button>
+      <button class="box" type="button" id="box2"></button>
+      <button class="box" type="button" id="box3"></button>
+      <button class="box" type="button" id="box4"></button>
+      <button class="box" type="button" id="box5"></button>
+      <button class="box" type="button" id="box6"></button>
+      <button class="box" type="button" id="box7"></button>
+      <button class="box" type="button" id="box8"></button>
+      <button class="box" type="button" id="box9"></button>
+    </div>
+    <p class="hint">On a keyboard, move with the arrow keys and press Enter to play.</p>
+
+    <section>
+      <h2>How it works</h2>
+      <p>The board is a list of nine squares. After each move the code checks the eight possible lines: three rows, three columns and two diagonals. If all nine squares are full and nobody has a line, it is a draw.</p>
+      <p>The rules are in <code>game.js</code>, apart from the page code, so they can be tested. The tests play every possible game.</p>
+    </section>
+    <section>
+      <h2>Limits</h2>
+      <p>There is no computer opponent, online play or score. Reloading the page starts a new game.</p>
+    </section>
+  </main>
+  <footer>By Sahel Bej. <a href="https://github.com/CoderSahel/Tic-Tac-Toe">See the code on GitHub</a></footer>
+  <noscript><p>This game needs JavaScript.</p></noscript>
+  <script src="game.js?v=1"></script>
+  <script src="script.js?v=1"></script>
+</body>
+</html>
+
+<!--       _
+       .__(.)< (MEOW)
+        \___)
+ ~~~~~~~~~~~~~~~~~~-->
